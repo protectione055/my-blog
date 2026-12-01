@@ -5,7 +5,7 @@ slug = "excalibur-voila"
 summary = "Excalibur 论文的中文译文，涵盖 VOILA 虚拟机、细粒度 JIT 编译、自适应查询执行与实验。"
 tags = ["Excalibur", "VOILA", "查询执行", "JIT", "向量化执行"]
 categories = ["数据库系统", "计算机技术"]
-draft = true
+draft = false
 +++
 
 {{< katex >}}
